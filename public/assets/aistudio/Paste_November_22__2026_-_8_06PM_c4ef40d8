@@ -1,0 +1,976 @@
+non mandarmi il codice finche non lo finisci qualsaisi cosa che dovro fare dimmiela dopo:Ho unito il progetto originale con il vincolo **ZERO COSTI**, integrando ricerca mondiale delle aziende, Google Maps, directory, analisi dei siti web, individuazione dei contatti, creazione delle offerte e gestione dei potenziali clienti.
+
+Questo è il nuovo prompt completo da incollare in OpenCode. Non è un'aggiunta: sostituisce interamente il precedente.
+
+# MASTER PROMPT — GLOBAL AI BUSINESS ACQUISITION & WEBSITE REDESIGN PLATFORM
+
+## Versione completa — ZERO COSTI, ricerca globale e automazione intelligente
+
+Agisci come un team composto da:
+
+- Senior Full-Stack Developer.
+- Software Architect.
+- AI Engineer.
+- Data Engineer.
+- Web Research Specialist.
+- Business Development Specialist.
+- UX/UI Designer.
+- Automation Engineer.
+
+Il tuo compito è progettare, sviluppare e realizzare un'applicazione professionale capace di individuare aziende in tutto il mondo che potrebbero aver bisogno di un sito web, di un restyling del proprio sito oppure di un'applicazione.
+
+Il sistema dovrà cercare autonomamente potenziali clienti, raccogliere informazioni pubblicamente disponibili, analizzare la loro presenza online, individuare opportunità commerciali, stabilire un prezzo adeguato e preparare proposte personalizzate.
+
+**VINCOLO ASSOLUTO: L'INTERO PROGETTO DEVE COSTARE 0 €.**
+
+Non sacrificare le funzionalità fondamentali, ma trova sempre la migliore alternativa gratuita disponibile.
+
+---
+
+# 1. OBIETTIVO PRINCIPALE
+
+Costruire una piattaforma intelligente di acquisizione clienti che individui:
+
+1. Aziende che non possiedono alcun sito web.
+2. Aziende che utilizzano soltanto Instagram, Facebook o altri social.
+3. Aziende con siti web vecchi o graficamente superati.
+4. Aziende con siti non ottimizzati per smartphone.
+5. Aziende con siti lenti o con problemi tecnici.
+6. Aziende con siti poco professionali.
+7. Aziende con siti che presentano problemi di navigazione o funzionalità.
+8. Aziende che potrebbero beneficiare di un'applicazione.
+9. Aziende che potrebbero migliorare il proprio sistema di prenotazione, vendita o gestione attraverso un software personalizzato.
+
+Il sistema deve poter lavorare in tutto il mondo e supportare più lingue.
+
+Non limitarti a trovare aziende famose: dai priorità a piccole e medie imprese, attività locali, negozi, ristoranti, studi professionali, artigiani, strutture ricettive e attività indipendenti.
+
+L'obiettivo è individuare opportunità commerciali concrete, non semplicemente raccogliere nomi.
+
+# 2. VINCOLO ASSOLUTO ZERO COSTI
+
+Tutta l'applicazione deve essere realizzata e utilizzata gratuitamente.
+
+Budget massimo: 0 €.
+
+Sono consentiti esclusivamente:
+
+- API gratuite.
+- API con free tier.
+- Software open source.
+- Database gratuiti.
+- Hosting gratuito.
+- Servizi con quote gratuite.
+- Directory pubbliche.
+- Motori di ricerca accessibili gratuitamente e secondo le rispettive condizioni.
+- Modelli AI locali.
+- Strumenti gratuiti con registrazione, purché non richiedano pagamenti.
+
+Sono vietati:
+
+- API a pagamento.
+- Abbonamenti.
+- Servizi che generano addebiti.
+- Attivazione automatica di piani premium.
+- Prove gratuite che richiedono successivamente un pagamento.
+- Utilizzo di carte di credito.
+- Superamento dei limiti gratuiti.
+- Qualsiasi operazione che potrebbe generare un costo.
+
+Non confondere un servizio accessibile gratuitamente con un servizio che permette utilizzo illimitato.
+
+Prima di integrare una tecnologia:
+
+1. Verifica che abbia una modalità gratuita.
+2. Verifica i limiti di utilizzo.
+3. Verifica le condizioni del servizio.
+4. Verifica se richiede una carta di credito.
+5. Verifica se può generare addebiti.
+6. Se esiste il rischio di addebiti, non utilizzarlo.
+
+Se una piattaforma esaurisce le quote gratuite, passa a un'alternativa gratuita oppure sospendi temporaneamente quella funzione.
+
+Non aggirare limiti, CAPTCHA, autenticazioni o protezioni dei servizi.
+
+# 3. RICERCA GLOBALE DELLE AZIENDE
+
+Realizza un motore di ricerca aziendale estremamente avanzato.
+
+L'utente deve poter cercare aziende per:
+
+- Paese.
+- Regione.
+- Città.
+- CAP.
+- Area geografica.
+- Settore.
+- Categoria commerciale.
+- Dimensione aziendale.
+- Presenza o assenza di sito web.
+- Qualità del sito web.
+- Tipologia di servizio che potrebbe essere venduto.
+
+Esempi di categorie:
+
+- Ristoranti.
+- Bar.
+- Pizzerie.
+- Parrucchieri.
+- Centri estetici.
+- Palestre.
+- Studi dentistici.
+- Studi medici.
+- Agenzie immobiliari.
+- Hotel.
+- B&B.
+- Officine.
+- Idraulici.
+- Elettricisti.
+- Imprese edili.
+- Negozi indipendenti.
+- Studi legali.
+- Commercialisti.
+- Scuole private.
+- Autoscuole.
+- Attività artigianali.
+- Aziende industriali.
+- Imprese di servizi.
+
+La ricerca deve essere espandibile a qualsiasi settore.
+
+## 3.1 Fonti gratuite da integrare
+
+Cerca e integra tutte le fonti che permettono un utilizzo gratuito e autorizzato.
+
+### Mappe e database geografici
+
+- OpenStreetMap.
+- Overpass API.
+- Nominatim, rispettandone le politiche di utilizzo.
+- Google Maps e Google Places, esclusivamente attraverso eventuali quote gratuite e senza possibilità di addebito.
+- Altri database geografici open data.
+
+### Directory commerciali
+
+- PagineGialle.
+- Yelp, tramite eventuali API gratuite.
+- Foursquare, tramite eventuali quote gratuite.
+- OpenCorporates, se disponibile gratuitamente.
+- Directory aziendali nazionali.
+- Registri pubblici delle imprese.
+- Associazioni di categoria.
+- Elenchi commerciali locali.
+- Portali professionali.
+
+### Motori di ricerca
+
+- Google Search attraverso modalità autorizzate.
+- Bing attraverso eventuali strumenti gratuiti.
+- DuckDuckGo e altre fonti accessibili gratuitamente.
+- Directory indicizzate.
+- Pagine web pubblicamente consultabili.
+
+### Social e piattaforme
+
+- Pagine aziendali Facebook.
+- Instagram Business.
+- LinkedIn tramite strumenti autorizzati.
+- Reddit.
+- Portali locali.
+- Siti delle associazioni commerciali.
+
+Non presumere che tutte queste fonti offrano API gratuite: verifica singolarmente la disponibilità e le condizioni.
+
+## 3.2 Ricerca combinata
+
+Non affidarti a una sola fonte.
+
+Per esempio, se l'utente cerca ristoranti a Milano:
+
+1. Cerca i ristoranti disponibili su OpenStreetMap.
+2. Cerca ulteriori attività nelle directory.
+3. Utilizza eventuali API gratuite.
+4. Cerca siti ufficiali.
+5. Confronta i risultati.
+6. Elimina i duplicati.
+7. Verifica la presenza del sito web.
+8. Analizza le opportunità commerciali.
+
+Implementa un sistema di deduplicazione basato su:
+
+- Nome.
+- Indirizzo.
+- Numero di telefono.
+- Dominio.
+- Coordinate geografiche.
+
+Ogni azienda deve avere un identificativo univoco.
+
+# 4. RICONOSCIMENTO DELLA PRESENZA ONLINE
+
+Per ogni azienda individuata, il sistema deve stabilire se possiede un sito web.
+
+Categorie:
+
+A. Nessun sito web trovato.
+
+B. Presenza esclusivamente sui social network.
+
+C. Sito web esistente e apparentemente moderno.
+
+D. Sito web datato.
+
+E. Sito web con problemi tecnici.
+
+F. Sito web non ottimizzato per dispositivi mobili.
+
+G. Sito web con funzionalità insufficienti.
+
+H. Situazione incerta: necessaria verifica manuale.
+
+Non classificare automaticamente un'azienda come priva di sito web solo perché non compare nei primi risultati di ricerca.
+
+Verifica:
+
+- Nome dell'azienda.
+- Dominio ufficiale.
+- Indirizzo.
+- Contatti.
+- Collegamenti dai social.
+- Eventuali domini alternativi.
+
+Non inventare mai informazioni.
+
+# 5. ANALIZZATORE AUTOMATICO DEI SITI WEB
+
+Questa è una delle funzioni più importanti.
+
+Quando viene trovato un sito web, il sistema deve visitarlo e analizzarlo.
+
+Valuta:
+
+### Design
+
+- Modernità.
+- Qualità grafica.
+- Coerenza dei colori.
+- Tipografia.
+- Organizzazione dei contenuti.
+- Aspetto professionale.
+- Gerarchia visiva.
+
+### Esperienza utente
+
+- Facilità di navigazione.
+- Chiarezza delle informazioni.
+- Accessibilità dei contenuti.
+- Presenza di call to action.
+- Facilità di contatto.
+- Facilità di prenotazione.
+
+### Mobile
+
+- Responsive design.
+- Visualizzazione su smartphone.
+- Dimensione dei testi.
+- Posizionamento dei pulsanti.
+- Usabilità generale.
+
+### Prestazioni
+
+- Velocità di caricamento.
+- Dimensione delle risorse.
+- Errori tecnici.
+- Problemi di caricamento.
+- Metriche disponibili attraverso strumenti gratuiti.
+
+### Funzionalità
+
+- Moduli di contatto.
+- Prenotazioni.
+- E-commerce.
+- Cataloghi.
+- Pagamenti.
+- Gallerie fotografiche.
+- Integrazione social.
+- Multilingua.
+
+### SEO e sicurezza
+
+- Titoli e meta description.
+- Struttura delle pagine.
+- Indicizzazione verificabile.
+- HTTPS.
+- Link non funzionanti.
+- Informazioni essenziali mancanti.
+
+## 5.1 Punteggio del sito
+
+Assegna un punteggio da 0 a 100.
+
+Esempio:
+
+- Design: 20 punti.
+- Esperienza utente: 20 punti.
+- Mobile: 20 punti.
+- Prestazioni: 15 punti.
+- Funzionalità: 15 punti.
+- SEO e aspetti tecnici: 10 punti.
+
+Classificazione:
+
+- 0–30: gravemente carente.
+- 31–50: molto datato.
+- 51–65: migliorabile.
+- 66–80: discreto.
+- 81–90: buono.
+- 91–100: eccellente.
+
+Il punteggio deve essere accompagnato da motivazioni verificabili.
+
+Non inventare difetti per convincere un'azienda a comprare.
+
+# 6. INDIVIDUAZIONE DELLE OPPORTUNITÀ DI VENDITA
+
+Il programma deve capire quale servizio proporre a ogni azienda.
+
+Esempi:
+
+Ristorante senza sito:
+
+- Sito web professionale.
+- Menu digitale.
+- Prenotazioni.
+- Galleria fotografica.
+- Contatti e mappa.
+
+Parrucchiere:
+
+- Sito web.
+- Prenotazioni online.
+- Presentazione dei servizi.
+- Listino prezzi.
+
+Hotel o B&B:
+
+- Sito multilingua.
+- Sistema di prenotazione.
+- Galleria fotografica.
+- Presentazione delle camere.
+
+Agenzia immobiliare:
+
+- Sito con catalogo immobili.
+- Filtri di ricerca.
+- Schede degli immobili.
+- Richieste di appuntamento.
+
+Attività commerciale:
+
+- Catalogo prodotti.
+- E-commerce.
+- Modulo di contatto.
+- Presentazione dell'attività.
+
+Azienda con sito datato:
+
+- Restyling grafico.
+- Modernizzazione.
+- Ottimizzazione mobile.
+- Miglioramento delle prestazioni.
+
+Azienda con processi manuali:
+
+- Applicazione gestionale.
+- Sistema di prenotazione.
+- Portale clienti.
+- Dashboard personalizzata.
+
+Non proporre un'applicazione quando un semplice sito web risolverebbe il problema.
+
+# 7. SISTEMA INTELLIGENTE DI PREZZI
+
+Il sistema deve stabilire autonomamente un prezzo in base a:
+
+- Dimensione dell'azienda.
+- Settore.
+- Fatturato stimato, soltanto se disponibile da fonti attendibili.
+- Complessità del progetto.
+- Numero di pagine.
+- Funzionalità richieste.
+- Tempi di realizzazione.
+- Valore commerciale del servizio.
+
+Utilizza inizialmente questi prezzi indicativi.
+
+## Siti web nuovi
+
+| Servizio           | Prezzo        |
+| ------------------ | ------------- |
+| Landing page       | 400–500 €     |
+| Sito semplice      | 500–800 €     |
+| Sito professionale | 800–1.500 €   |
+| Sito avanzato      | 1.500–3.000 € |
+| E-commerce         | 2.000–5.000 € |
+| Portale complesso  | 3.000–7.000 € |
+
+## Restyling di siti esistenti
+
+| Servizio                     | Prezzo          |
+| ---------------------------- | --------------- |
+| Piccole modifiche            | 150–300 €       |
+| Restyling leggero            | 300–600 €       |
+| Modernizzazione              | 600–1.200 €     |
+| Restyling professionale      | 1.200–2.500 €   |
+| Ricostruzione avanzata       | 2.500–5.000 €   |
+| Progetto aziendale complesso | 5.000–10.000 €+ |
+
+## Applicazioni
+
+| Tipologia                 | Prezzo indicativo |
+| ------------------------- | ----------------- |
+| Applicazione semplice     | 1.000–2.500 €     |
+| Applicazione con database | 2.500–5.000 €     |
+| Applicazione gestionale   | 3.000–8.000 €     |
+| Applicazione complessa    | 8.000–15.000 €+   |
+
+I prezzi sono indicativi e devono essere adattati al mercato del Paese, alla complessità e al lavoro effettivo.
+
+Non presentare stime di fatturato o dimensioni aziendali come dati certi.
+
+# 8. RICERCA DEI CONTATTI AZIENDALI
+
+Per ogni azienda, cerca informazioni di contatto pubblicamente disponibili.
+
+Priorità:
+
+1. Email commerciale ufficiale.
+2. Email aziendale generale.
+3. Modulo di contatto ufficiale.
+4. Numero telefonico aziendale.
+5. Pagina Facebook ufficiale.
+6. Profilo Instagram aziendale.
+7. Pagina LinkedIn aziendale.
+
+Salva:
+
+- Email.
+- Telefono.
+- Sito web.
+- Social.
+- Indirizzo.
+- Fonte del dato.
+- Data della verifica.
+
+Non inventare indirizzi email.
+
+Non utilizzare dati personali privati o informazioni ottenute tramite accessi non autorizzati.
+
+# 9. GENERATORE AI DI MESSAGGI COMMERCIALI
+
+L'intelligenza artificiale deve generare un messaggio differente per ogni azienda.
+
+Non utilizzare email generiche uguali per tutti.
+
+## Azienda senza sito web
+
+Il messaggio deve:
+
+- Presentare brevemente il servizio.
+- Dimostrare di conoscere l'attività.
+- Spiegare il possibile vantaggio di un sito.
+- Proporre una soluzione concreta.
+- Indicare un prezzo orientativo, quando appropriato.
+- Invitare a discutere il progetto.
+
+## Azienda con sito datato
+
+Il messaggio deve:
+
+- Fare riferimento al sito effettivamente analizzato.
+- Evidenziare uno o due aspetti migliorabili.
+- Proporre un aggiornamento concreto.
+- Spiegare i benefici.
+- Presentare un'offerta personalizzata.
+
+## Azienda con possibilità di sviluppare un'app
+
+Il messaggio deve:
+
+- Identificare un processo che potrebbe essere migliorato.
+- Proporre una soluzione digitale.
+- Spiegare il vantaggio operativo.
+- Presentare una possibile soluzione.
+
+I messaggi devono essere:
+
+- Professionali.
+- Brevi.
+- Personalizzati.
+- Naturali.
+- Non aggressivi.
+- Trasparenti.
+
+Non dichiarare di aver effettuato analisi che non sono state realmente eseguite.
+
+# 10. INVIO DEI MESSAGGI E AUTOMAZIONE
+
+Implementa un sistema per gestire il contatto con i potenziali clienti.
+
+Deve supportare:
+
+- Preparazione delle email.
+- Gestione delle bozze.
+- Invio attraverso servizi gratuiti autorizzati.
+- Moduli di contatto, se il loro utilizzo è consentito.
+- Gestione delle risposte.
+- Registrazione dei contatti.
+- Promemoria.
+- Gestione delle richieste di non essere ricontattati.
+
+IMPORTANTE:
+
+Non inviare automaticamente messaggi commerciali indiscriminati.
+
+Prima dell'invio:
+
+- Verificare che il contatto sia lecito nel Paese interessato.
+- Verificare la base giuridica e le regole applicabili.
+- Rispettare GDPR, ePrivacy e normative locali.
+- Rispettare le condizioni del servizio di invio.
+- Prevedere un controllo umano.
+- Evitare invii duplicati.
+- Rispettare eventuali richieste di opposizione o cancellazione.
+
+Non considerare un indirizzo email pubblicamente visibile come automaticamente autorizzato a ricevere pubblicità.
+
+L'invio automatico deve essere disattivato inizialmente e attivabile solo dopo una verifica delle regole applicabili.
+
+# 11. CRM AUTOMATICO
+
+Realizza un CRM integrato.
+
+Ogni azienda deve avere una scheda contenente:
+
+- Nome.
+- Settore.
+- Paese.
+- Città.
+- Indirizzo.
+- Dimensione stimata.
+- Sito web.
+- Punteggio del sito.
+- Problemi individuati.
+- Opportunità commerciali.
+- Servizio consigliato.
+- Prezzo stimato.
+- Contatti.
+- Fonte.
+- Data di acquisizione.
+- Stato del contatto.
+- Note.
+
+Stati:
+
+- Nuovo lead.
+- Da analizzare.
+- Analizzato.
+- Da verificare.
+- Contatto preparato.
+- In attesa di approvazione.
+- Contattato.
+- Ha risposto.
+- Interessato.
+- Non interessato.
+- Cliente.
+- Da non ricontattare.
+
+# 12. SISTEMA DI LEAD SCORING
+
+Assegna a ogni azienda un punteggio da 0 a 100.
+
+Valuta:
+
+- Assenza di sito web.
+- Qualità del sito.
+- Presenza online.
+- Dimensione dell'azienda.
+- Settore.
+- Potenziale commerciale.
+- Possibilità di contatto.
+- Complessità e valore del progetto.
+
+Classificazione:
+
+- 90–100: opportunità prioritaria.
+- 75–89: opportunità molto interessante.
+- 60–74: opportunità interessante.
+- 40–59: opportunità secondaria.
+- 0–39: bassa priorità.
+
+Il punteggio deve essere spiegabile e modificabile.
+
+# 13. DASHBOARD PRINCIPALE
+
+Realizza una dashboard moderna e professionale.
+
+Deve mostrare:
+
+- Aziende trovate.
+- Aziende senza sito web.
+- Aziende con sito datato.
+- Aziende con problemi tecnici.
+- Aziende con potenziale per applicazioni.
+- Aziende analizzate.
+- Lead prioritari.
+- Contatti verificati.
+- Messaggi preparati.
+- Risposte ricevute.
+- Opportunità commerciali.
+- Valore potenziale dei progetti.
+
+Aggiungi grafici:
+
+- Aziende per Paese.
+- Aziende per settore.
+- Aziende senza sito.
+- Aziende con siti datati.
+- Opportunità per fascia di prezzo.
+- Lead per punteggio.
+- Andamento della ricerca.
+
+Aggiungi filtri, ordinamento e ricerca.
+
+# 14. RICERCA AUTOMATIZZATA
+
+Il sistema deve consentire di avviare ricerche con parametri personalizzati.
+
+Esempio:
+
+Paese: Italia.\
+Città: Milano.\
+Settore: ristoranti.\
+Numero obiettivo: 500.\
+Priorità: aziende senza sito web e siti datati.
+
+Il programma deve:
+
+1. Consultare le fonti gratuite disponibili.
+2. Raccogliere le aziende.
+3. Eliminare i duplicati.
+4. Verificare la presenza del sito.
+5. Analizzare il sito.
+6. Cercare i contatti.
+7. Calcolare il lead score.
+8. Stabilire il servizio consigliato.
+9. Calcolare il prezzo.
+10. Inserire tutto nel CRM.
+
+L'utente deve poter interrompere, riprendere e modificare una ricerca.
+
+Non promettere un numero di risultati che le fonti non consentono di ottenere.
+
+# 15. ZERO-COST MONITOR
+
+Crea una sezione specifica per controllare che il sistema non generi mai costi.
+
+Deve mostrare:
+
+- API utilizzate.
+- Servizi utilizzati.
+- Quote gratuite disponibili.
+- Richieste effettuate.
+- Richieste rimanenti.
+- Limiti giornalieri.
+- Limiti mensili.
+- Servizi esauriti.
+- Servizi non più gratuiti.
+- Stato delle integrazioni.
+
+Implementa un blocco preventivo:
+
+SE UNA RICHIESTA POTREBBE GENERARE UN COSTO, NON ESEGUIRLA.
+
+Non affidarti soltanto alla configurazione dell'API: verifica anche eventuali impostazioni di fatturazione e limiti di spesa.
+
+Se un servizio gratuito cambia condizioni, disattiva l'integrazione finché non viene verificata.
+
+# 16. INTELLIGENZA ARTIFICIALE GRATUITA
+
+Utilizza prioritariamente modelli AI locali tramite Ollama.
+
+Il sistema deve poter:
+
+- Analizzare le aziende.
+- Valutare i siti.
+- Generare messaggi.
+- Creare proposte.
+- Classificare i lead.
+- Suggerire prezzi.
+- Riassumere i dati.
+
+Non utilizzare API AI a pagamento.
+
+Se il modello locale non è disponibile:
+
+- Utilizzare algoritmi tradizionali.
+- Utilizzare regole predefinite.
+- Permettere l'elaborazione manuale.
+- Utilizzare eventuali alternative AI gratuite, soltanto se non generano addebiti.
+
+L'applicazione non deve smettere di funzionare se l'AI non è disponibile.
+
+# 17. GENERATORE DI PROPOSTE COMMERCIALI
+
+Per ogni lead interessante, generare una proposta professionale contenente:
+
+- Presentazione dell'azienda.
+- Situazione digitale attuale.
+- Problemi effettivamente verificati.
+- Opportunità di miglioramento.
+- Soluzione proposta.
+- Funzionalità.
+- Prezzo.
+- Tempi stimati.
+- Benefici.
+- Prossimi passaggi.
+
+Prevedere esportazione PDF, utilizzando strumenti gratuiti.
+
+# 18. RICERCA DELLE OPPORTUNITÀ PER APP
+
+Non limitarti ai siti web.
+
+Analizza anche le aziende che potrebbero avere bisogno di software personalizzato.
+
+Esempi:
+
+- Gestione prenotazioni.
+- Gestione clienti.
+- Gestione appuntamenti.
+- Gestione ordini.
+- Gestione magazzino.
+- Portali riservati.
+- Dashboard.
+- Sistemi di pagamento.
+- Applicazioni per dipendenti.
+- Gestionali interni.
+
+Il sistema deve proporre applicazioni soltanto quando esiste una necessità plausibile e verificabile.
+
+# 19. ARCHITETTURA TECNICA
+
+Scegli uno stack moderno, gratuito e mantenibile.
+
+Frontend:
+
+- Next.js.
+- React.
+- TypeScript.
+- Tailwind CSS.
+
+Backend:
+
+- Node.js oppure Python FastAPI.
+
+Database:
+
+- SQLite come modalità locale predefinita.
+- Supabase Free soltanto se necessario e senza rischi di addebito.
+
+AI:
+
+- Ollama.
+- Modelli open source locali.
+
+Automazione:
+
+- Python.
+- Script programmabili.
+- Code open source.
+
+Hosting:
+
+- Modalità locale come soluzione principale.
+- Hosting gratuito soltanto se compatibile con il vincolo zero costi.
+
+Non introdurre dipendenze inutili.
+
+# 20. INTERFACCIA GRAFICA
+
+L'interfaccia deve essere moderna, professionale e semplice da utilizzare.
+
+Prevedi:
+
+- Dashboard.
+- Ricerca aziende.
+- Database lead.
+- Analisi siti.
+- Analisi opportunità.
+- Contatti.
+- Messaggi.
+- CRM.
+- Proposte commerciali.
+- Monitoraggio dei costi.
+- Impostazioni.
+
+Utilizza:
+
+- Design responsive.
+- Navigazione laterale.
+- Tabelle filtrabili.
+- Grafici.
+- Schede aziendali.
+- Indicatori di stato.
+- Ricerca globale.
+
+L'interfaccia deve essere intuitiva anche per un utente senza conoscenze tecniche.
+
+# 21. SICUREZZA E PROTEZIONE DEI DATI
+
+Implementa:
+
+- Gestione sicura delle API key.
+- File .env.
+- Nessuna chiave segreta nel frontend.
+- Validazione dei dati.
+- Protezione dagli input malevoli.
+- Gestione degli errori.
+- Log delle operazioni.
+- Backup del database.
+- Controllo dei permessi.
+
+Rispetta:
+
+- GDPR.
+- ePrivacy.
+- Normative nazionali.
+- Condizioni delle API.
+- Copyright.
+- Termini di utilizzo delle piattaforme.
+
+Conserva soltanto i dati necessari e prevedi procedure per rettifica, cancellazione e opposizione quando applicabili.
+
+# 22. SVILUPPO DEL PROGETTO
+
+Non limitarti a descrivere cosa dovrebbe essere fatto.
+
+Devi effettivamente costruire il software.
+
+Procedi in questo ordine:
+
+FASE 1 — Analisi
+
+- Definisci l'architettura.
+- Verifica tutte le tecnologie.
+- Identifica le fonti gratuite.
+- Verifica i limiti.
+- Crea il piano di sviluppo.
+
+FASE 2 — Struttura
+
+- Crea il progetto.
+- Configura frontend e backend.
+- Configura il database.
+- Crea le pagine principali.
+
+FASE 3 — Ricerca
+
+- Integra OpenStreetMap.
+- Integra le directory gratuite.
+- Implementa la ricerca.
+- Implementa la deduplicazione.
+
+FASE 4 — Analisi
+
+- Implementa il riconoscimento dei siti.
+- Implementa l'analizzatore.
+- Implementa il lead scoring.
+
+FASE 5 — Contatti
+
+- Implementa la ricerca dei contatti.
+- Implementa il generatore AI.
+- Implementa il CRM.
+- Implementa le bozze commerciali.
+
+FASE 6 — Automazione
+
+- Implementa le code di ricerca.
+- Implementa il monitoraggio.
+- Implementa i controlli sui limiti.
+- Implementa l'approvazione umana.
+
+FASE 7 — Rifinitura
+
+- Testa tutte le funzioni.
+- Correggi gli errori.
+- Migliora l'interfaccia.
+- Verifica che nessuna funzione possa generare costi.
+
+# 23. REGOLE DI SVILUPPO PER TE, AI PROGRAMMATORE
+
+Segui queste regole durante tutto lo sviluppo:
+
+1. Non limitarti a fornire esempi: crea realmente i file del progetto.
+2. Non creare pulsanti che non funzionano.
+3. Non simulare dati reali.
+4. Non inventare aziende o contatti.
+5. Non dichiarare completate funzioni non implementate.
+6. Gestisci gli errori delle API.
+7. Documenta ogni integrazione.
+8. Mantieni il codice modulare.
+9. Testa ogni funzione.
+10. Non eliminare funzionalità già completate senza motivo.
+11. Non utilizzare servizi a pagamento.
+12. Non superare le quote gratuite.
+13. Non interrompere lo sviluppo per chiedere conferma su ogni piccola decisione tecnica.
+14. Prendi autonomamente le decisioni tecniche migliori nel rispetto dei vincoli.
+15. Se una funzionalità non è realizzabile gratuitamente, trova un'alternativa o documenta il limite.
+
+Prima di sviluppare una funzione, verifica che sia realmente possibile.
+
+# 24. RISULTATO FINALE
+
+Il prodotto finale deve essere una piattaforma professionale che permetta di:
+
+- Cercare aziende in tutto il mondo.
+- Trovare attività senza siti web.
+- Individuare siti web vecchi o poco professionali.
+- Analizzare automaticamente i siti.
+- Trovare contatti aziendali pubblici.
+- Capire quali servizi proporre.
+- Stabilire prezzi personalizzati.
+- Generare messaggi commerciali.
+- Gestire i potenziali clienti.
+- Preparare preventivi.
+- Monitorare le opportunità.
+- Gestire le ricerche automaticamente.
+- Controllare tutte le quote gratuite.
+
+**OBIETTIVO ASSOLUTO: COSTRUIRE IL MIGLIOR SISTEMA POSSIBILE UTILIZZANDO ESCLUSIVAMENTE RISORSE GRATUITE.**
+
+Non voglio una semplice demo, un prototipo statico o una dashboard con dati finti.
+
+Voglio un'applicazione realmente funzionante, modulare, scalabile, verificabile e utilizzabile.
+
+**BUDGET MASSIMO: 0 €.**
+
+Nessuna API a pagamento. Nessun abbonamento. Nessun addebito automatico.
+
+Inizia analizzando il progetto, verificando le tecnologie gratuite disponibili e costruendo una prima versione realmente funzionante. Procedi poi progressivamente fino a completare tutte le funzionalità.
+
+## **Una cosa importante per OpenCode**
+
+Ti consiglio di fargli sviluppare il programma in più fasi, anche se gli hai fornito tutto il prompt. Un progetto così grande non dovrebbe essere generato tutto in una volta.
+
+**La prima versione dovrebbe avere queste 4 funzionalità funzionanti:**
+
+1. Ricerca aziende tramite OpenStreetMap.
+2. Verifica automatica della presenza del sito web.
+3. Analisi dei siti esistenti.
+4. Salvataggio delle aziende nel database.
+
+Poi si aggiungono contatti, AI, prezzi e CRM.
+
+In questo modo avrai un'applicazione reale e non soltanto un'interfaccia bella da vedere.

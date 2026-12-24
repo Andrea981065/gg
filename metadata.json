@@ -1,0 +1,6 @@
+{
+  "name": "LeadAtlas Zero",
+  "description": "Piattaforma Zero-Costi per ricerca globale aziende, audit automatico siti web, lead scoring, proposte commerciali e CRM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
