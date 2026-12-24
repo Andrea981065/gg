@@ -1,0 +1,8 @@
+[build]
+  command = "bun run build"
+  publish = "dist"
+
+[build.environment]
+  # bun.lock uses lockfile version 2, which the build image's default Bun
+  # (1.3.12) can't read. Keep this at or above the version that writes bun.lock.
+  BUN_VERSION = "1.5.0"
